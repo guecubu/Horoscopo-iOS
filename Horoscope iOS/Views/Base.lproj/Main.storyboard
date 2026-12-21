@@ -41,7 +41,7 @@
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="HoroscopeDates" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ty1-yd-nPH">
-                                                    <rect key="frame" x="105" y="49" width="285" height="21"/>
+                                                    <rect key="frame" x="105" y="49" width="249" height="21"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <color key="textColor" systemColor="secondaryLabelColor"/>
@@ -124,7 +124,7 @@
                                             <action selector="periodChanged:" destination="7WC-Jb-n6j" eventType="valueChanged" id="4QF-fG-r9i"/>
                                         </connections>
                                     </segmentedControl>
-                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" textAlignment="justified" translatesAutoresizingMaskIntoConstraints="NO" id="coD-4A-rQw">
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" editable="NO" textAlignment="justified" translatesAutoresizingMaskIntoConstraints="NO" id="coD-4A-rQw">
                                         <rect key="frame" x="28" y="285" width="346" height="392"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -133,6 +133,7 @@
                                         <color key="textColor" systemColor="labelColor"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                         <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                        <dataDetectorType key="dataDetectorTypes" shipmentTrackingNumber="YES" flightNumber="YES"/>
                                     </textView>
                                 </subviews>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -182,16 +183,19 @@
             <objects>
                 <navigationController automaticallyAdjustsScrollViewInsets="NO" id="MhF-XP-uan" sceneMemberID="viewController">
                     <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="redraw" largeTitles="YES" id="BCS-YX-gAE">
-                        <rect key="frame" x="0.0" y="62" width="402" height="106"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" backIndicatorTransitionMaskImage="arrow.uturn.backward" catalog="system" id="BCS-YX-gAE">
+                        <rect key="frame" x="0.0" y="62" width="402" height="107.33333333333334"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <textAttributes key="titleTextAttributes">
                             <fontDescription key="fontDescription" name="Papyrus" family="Papyrus" pointSize="18"/>
                         </textAttributes>
                         <textAttributes key="largeTitleTextAttributes">
-                            <fontDescription key="fontDescription" name="BodoniSvtyTwoSCITCTT-Book" family="Bodoni 72 Smallcaps" pointSize="36"/>
-                            <offsetWrapper key="textShadowOffset" horizontal="0.0" vertical="0.0"/>
+                            <fontDescription key="fontDescription" name="BradleyHandITCTT-Bold" family="Bradley Hand" pointSize="41"/>
+                            <color key="textColor" systemColor="systemOrangeColor"/>
+                            <color key="textShadowColor" systemColor="systemFillColor"/>
+                            <offsetWrapper key="textShadowOffset" horizontal="3" vertical="2"/>
                         </textAttributes>
+                        <imageReference key="backIndicatorImage" image="arrowshape.turn.up.backward" catalog="system" renderingMode="template"/>
                     </navigationBar>
                     <nil name="viewControllers"/>
                     <connections>
@@ -206,6 +210,8 @@
     <color key="tintColor" name="AccentColor"/>
     <resources>
         <image name="aries-icon" width="800" height="800"/>
+        <image name="arrow.uturn.backward" catalog="system" width="128" height="117"/>
+        <image name="arrowshape.turn.up.backward" catalog="system" width="128" height="107"/>
         <image name="heart.fill" catalog="system" width="128" height="111"/>
         <image name="square.and.arrow.up" catalog="system" width="107" height="128"/>
         <image name="virgo-icon" width="800" height="800"/>
@@ -220,6 +226,9 @@
         </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemFillColor">
+            <color red="0.47058823529999999" green="0.47058823529999999" blue="0.50196078430000002" alpha="0.20000000000000001" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemOrangeColor">
             <color red="1" green="0.55294117649999996" blue="0.15686274510000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
